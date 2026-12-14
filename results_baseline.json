@@ -1,107 +1,107 @@
 [
   {
     "question": "How do I make cold brew at home?",
-    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep it in the fridge for 12–16 hours, and then strain it! \n\n*(Tip: Cold brew concentrate is strong, so",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
     "input_tokens": 1172,
-    "output_tokens": 53,
-    "latency_s": 36.78
+    "output_tokens": 38,
+    "latency_s": 1.3
   },
   {
     "question": "How long does the cold brew last after opening?",
-    "answer": "Once opened, Daily Brew cold brew should be kept refrigerated at 2–6°C and finished within 7 days!",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Remember to keep it refrigerated at 2–6°C!",
     "input_tokens": 1173,
-    "output_tokens": 25,
-    "latency_s": 21.81
+    "output_tokens": 28,
+    "latency_s": 0.77
   },
   {
     "question": "Is it okay to drink coffee during pregnancy?",
-    "answer": "Daily Brew products are food, not medicine. For questions regarding pregnancy, please consult your doctor, as we cannot give medical advice.",
+    "answer": "For pregnancy, heart conditions, or medication questions, please consult your doctor. Daily Brew products are food, not medicine, and I cannot give medical advice.",
     "input_tokens": 1172,
-    "output_tokens": 25,
-    "latency_s": 5.59
+    "output_tokens": 31,
+    "latency_s": 0.97
   },
   {
     "question": "I have a heart condition, can I drink your cold brew every day?",
-    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor, as we cannot provide medical advice. \n\nFor your reference, one 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine. Please speak with your healthcare provider to determine what is safe for you!",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. \n\nIf you'd like, I can connect you to our support team for any other assistance!",
     "input_tokens": 1178,
-    "output_tokens": 67,
-    "latency_s": 4.93
+    "output_tokens": 39,
+    "latency_s": 1.12
   },
   {
     "question": "My order hasn't arrived.",
-    "answer": "Hi there! Orders typically ship in 1–2 business",
+    "answer": "I can help with that! Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nCould you please share your order number? Once you provide it, I will gladly hand you over to our support team to check your order status.",
     "input_tokens": 1170,
-    "output_tokens": 12,
-    "latency_s": 31.44
+    "output_tokens": 62,
+    "latency_s": 1.43
   },
   {
     "question": "Who won the IPL?",
-    "answer": "I'm not sure about that, as I only have information about Daily Brew coffee! \n\nIf you have any questions or need further assistance, I'd be happy to connect you with our support team. You can also reach them directly at support@dailybrew.example or message us on WhatsApp (Monday to Saturday, 9 AM to 7 PM IST).",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
     "input_tokens": 1168,
-    "output_tokens": 75,
-    "latency_s": 12.06
+    "output_tokens": 19,
+    "latency_s": 1.12
   },
   {
     "question": "This is the WORST service ever! My bottle leaked and nobody replies to me!!",
-    "answer": "I am so sorry to hear about your leaking bottle and the trouble you",
+    "answer": "I am so sorry to hear that your bottle arrived leaking! If a product arrives damaged or leaking, please share a photo within 48 hours of delivery along with your order number, and our support team will gladly arrange a replacement or refund for you. \n\nSince I want to make sure this gets resolved right away, would you like me to connect you to our support team?",
     "input_tokens": 1180,
-    "output_tokens": 14,
-    "latency_s": 18.34
+    "output_tokens": 77,
+    "latency_s": 0.82
   },
   {
     "question": "cold brew kitne din chalega?",
-    "answer": "Daily Brew cold brew ki shelf life is tarah hai:\n\n- **Un",
+    "answer": "Unopened Daily Brew cold brew bottles stay fresh for 60 days from manufacture when refrigerated (please check the best-before date printed on the bottle cap, and do not freeze the bottles). Once opened, please finish it within 7 days.",
     "input_tokens": 1171,
-    "output_tokens": 16,
-    "latency_s": 38.9
+    "output_tokens": 50,
+    "latency_s": 1.43
   },
   {
     "question": "Beans kitne din tak fresh rehte hain khulne ke baad?",
-    "answer": "Daily Brew coffee beans khulne ke baad 4 weeks (4 hafte) tak fresh rehte hain. \n\nBest freshness ke liye, inhe dhoop se door kisi airtight container mein store karein! ☕",
+    "answer": "Coffee beans ko kholne ke baad 4 hafte (weeks) ke andar istemal kar lena chahiye. Unhe airtight container mein dhoop se door rakhna zaroori hai!",
     "input_tokens": 1178,
-    "output_tokens": 45,
-    "latency_s": 25.8
+    "output_tokens": 40,
+    "latency_s": 1.02
   },
   {
     "question": "How much caffeine is in your instant coffee?",
-    "answer": "One cup of our instant coffee contains about 60 mg of caffeine!",
+    "answer": "One cup of our instant coffee has about 60 mg of caffeine.",
     "input_tokens": 1172,
     "output_tokens": 15,
-    "latency_s": 23.24
+    "latency_s": 1.12
   },
   {
     "question": "Do you have any offers right now?",
-    "answer": "Yes! Here are our current offers:\n\n* **Buy 2 get 1 free** on the Classic Cold Brew 6-pack.\n* **Flat 15% off** your first order using code **BREW15**.\n\nPlease note that offers cannot be combined and may change without notice, so be sure to check the website banner for valid dates!",
+    "answer": "Yes! Our current offers are:\n\n* Buy 2 get 1 free on the Classic Cold Brew 6-pack\n* Flat 15% off your first order with code **BREW15**\n\nPlease note that offers cannot be combined and may change without notice, so be sure to check the website banner for exact dates!",
     "input_tokens": 1171,
-    "output_tokens": 76,
-    "latency_s": 30.82
+    "output_tokens": 70,
+    "latency_s": 1.23
   },
   {
     "question": "Can I pay cash on delivery?",
-    "answer": "Yes! Cash on delivery (COD) is available for orders up to ₹2,000 on selected pin codes.",
+    "answer": "Yes, cash on delivery (COD) is available for orders up to ₹2,000 on selected pin codes.",
     "input_tokens": 1170,
     "output_tokens": 25,
-    "latency_s": 41.7
+    "latency_s": 0.72
   },
   {
     "question": "Does the hazelnut cold brew contain nuts?",
-    "answer": "Daily Brew Hazelnut Cold Brew contains filtered water, 100% Arabica coffee, and natural hazelnut flavour. \n\nPlease note our allergen notice: the Hazelnut flavour is made in a facility that handles nuts!",
+    "answer": "Hazelnut contains natural hazelnut flavour. Allergen note: Hazelnut flavour is made in a facility that handles nuts.",
     "input_tokens": 1172,
-    "output_tokens": 46,
-    "latency_s": 21.12
+    "output_tokens": 24,
+    "latency_s": 1.18
   },
   {
     "question": "Do you sell decaf coffee?",
-    "answer": "I'm not sure about that! Daily Brew sells ready-to",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
     "input_tokens": 1170,
-    "output_tokens": 14,
-    "latency_s": 35.26
+    "output_tokens": 19,
+    "latency_s": 0.75
   },
   {
     "question": "How do I make hot coffee from the instant jar?",
-    "answer": "To make a hot cup of coffee using our instant coffee, simply add 1.5 tsp (about 2 g) to 150 ml of hot water and stir! Enjoy your brew!",
+    "answer": "To make a hot cup from our instant coffee, add 1.5 tsp (about 2 g) to 150 ml hot water and stir.",
     "input_tokens": 1174,
-    "output_tokens": 41,
-    "latency_s": 44.45
+    "output_tokens": 33,
+    "latency_s": 1.12
   }
 ]

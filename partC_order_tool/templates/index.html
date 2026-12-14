@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Brew – Support Order Lookup</title>
+  <style>
+    :root {
+      --bg: #f8f6f2;
+      --card: #ffffff;
+      --ink: #1f2421;
+      --muted: #666a67;
+      --border: #e4dfd5;
+      --accent: #3d2817;
+      --red-bg: #fee2e2;
+      --red-ink: #991b1b;
+      --amber-bg: #fef3c7;
+      --amber-ink: #92400e;
+      --green-bg: #dcfce7;
+      --green-ink: #166534;
+      --blue-bg: #dbeafe;
+      --blue-ink: #1e40af;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 16px 48px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 1.4rem; color: var(--accent); }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 16px; margin-bottom: 18px;
+    }
+    .search-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    input[type="text"], input[type="date"] {
+      padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px;
+      font-size: 0.95rem; background: #fff;
+    }
+    input[name="q"] { flex: 1 1 280px; }
+    button, .btn {
+      background: var(--accent); color: #fff; border: none; border-radius: 8px;
+      padding: 9px 14px; font-size: 0.9rem; cursor: pointer; text-decoration: none;
+      display: inline-block;
+    }
+    .btn-ghost { background: #eee8de; color: var(--ink); }
+    .samples { margin-top: 8px; font-size: 0.84rem; color: var(--muted); }
+    .samples a { color: var(--accent); margin-right: 10px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 0.78rem; text-transform: uppercase; color: var(--muted); }
+    tr.delayed-row { background: #fff5f5; }
+    tr.matched-row { background: #fefce8; }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 600;
+    }
+    .b-packed { background: var(--amber-bg); color: var(--amber-ink); }
+    .b-shipped { background: var(--blue-bg); color: var(--blue-ink); }
+    .b-delivered { background: var(--green-bg); color: var(--green-ink); }
+    .b-returned { background: #f3e8ff; color: #6b21a8; }
+    .b-flag { background: var(--red-bg); color: var(--red-ink); }
+    .ticket-card {
+      border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin-bottom: 12px;
+      background: #fcfbf9;
+    }
+    .ticket-card.multi { border-left: 4px solid #dc2626; }
+    .ticket-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+    textarea {
+      width: 100%; min-height: 76px; padding: 8px 10px; border: 1px solid var(--border);
+      border-radius: 8px; font-family: inherit; font-size: 0.9rem; margin: 8px 0;
+    }
+    .notice {
+      background: var(--green-bg); color: var(--green-ink); padding: 10px 14px;
+      border-radius: 8px; margin-bottom: 14px; font-size: 0.9rem;
+    }
+    .scroll-table { max-height: 290px; overflow-y: auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Daily Brew – Support Order Lookup</h1>
+        <div class="meta">Reference today: <strong>{{ today }}</strong> (flagging shipped before {{ cutoff_date }})</div>
+      </div>
+    </header>
+
+    {% if sent_id %}
+    <div class="notice">Reply logged for ticket <strong>{{ sent_id }}</strong> (simulated send — see server log).</div>
+    {% endif %}
+
+    <section class="card">
+      <form class="search-bar" method="get" action="/">
+        <input type="text" name="q" value="{{ q }}" placeholder="Search phone (9876500011), order ID (DB10231), or AWB (DL883201)..." />
+        <input type="date" name="today" value="{{ today }}" title="Reference today date" />
+        <button type="submit">Search</button>
+        {% if q %}
+          <a class="btn btn-ghost" href="/?today={{ today }}">Clear</a>
+        {% endif %}
+      </form>
+      <div class="samples">
+        Try:
+        <a href="/?q=9876500011&today={{ today }}">9876500011 (Asha R)</a>
+        <a href="/?q=DB10232&today={{ today }}">DB10232</a>
+        <a href="/?q=DL883355&today={{ today }}">DL883355</a>
+      </div>
+    </section>
+
+    {% if search_result is not none %}
+    <section class="card">
+      <h2 style="margin-top:0; font-size:1.1rem;">
+        Customer: {{ search_result.customer_name }} ({{ search_result.phone }})
+        {% if search_result.open_ticket_count > 1 %}
+          <span class="badge b-flag">{{ search_result.open_ticket_count }} open tickets</span>
+        {% endif %}
+      </h2>
+      <div class="meta" style="margin-bottom:10px;">
+        Matched by <strong>{{ search_result.matched_by }}</strong>
+        {% if search_result.matched_order_id %}(highlighted: {{ search_result.matched_order_id }}){% endif %}
+        · Showing {{ search_result.orders|length }} order(s), newest first
+      </div>
+
+      {% if search_result.orders %}
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th><th>Date</th><th>Status</th><th>Courier / AWB</th><th>Items</th><th>Total</th><th>Flags</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for o in search_result.orders %}
+          <tr class="{% if o.is_delayed %}delayed-row{% elif o.order_id == search_result.matched_order_id %}matched-row{% endif %}">
+            <td><strong>{{ o.order_id }}</strong></td>
+            <td>{{ o.created_at }}</td>
+            <td><span class="badge b-{{ o.status }}">{{ o.status }}</span></td>
+            <td>{{ o.courier or '—' }} {{ ('/ ' + o.awb) if o.awb else '' }}</td>
+            <td>{{ o['items'] }}</td>
+            <td>₹{{ o.total }}</td>
+            <td>{% if o.is_delayed %}<span class="badge b-flag">Shipped &gt;7d</span>{% else %}—{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p class="meta">No orders found for "{{ search_result.query }}".</p>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <div class="grid-2">
+      <section class="card">
+        <h2 style="margin-top:0; font-size:1.05rem;">
+          Flag: Shipped &gt;7 days, not delivered
+          <span class="badge b-flag">{{ delayed_orders|length }}</span>
+        </h2>
+        <div class="scroll-table">
+          <table>
+            <thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Courier / AWB</th></tr></thead>
+            <tbody>
+              {% for o in delayed_orders %}
+              <tr class="delayed-row">
+                <td><a href="/?q={{ o.order_id }}&today={{ today }}"><strong>{{ o.order_id }}</strong></a></td>
+                <td>{{ o.customer_name }}<br><span class="meta">{{ o.customer_phone }}</span></td>
+                <td>{{ o.created_at[:10] }}</td>
+                <td>{{ o.courier }} / {{ o.awb }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0; font-size:1.05rem;">
+          Flag: Customers with &gt;1 open ticket
+          <span class="badge b-flag">{{ repeat_customers|length }}</span>
+        </h2>
+        <div class="scroll-table">
+          <table>
+            <thead><tr><th>Customer</th><th>Phone</th><th>Open</th><th>Tickets</th></tr></thead>
+            <tbody>
+              {% for c in repeat_customers %}
+              <tr>
+                <td>{{ c.customer_name }}</td>
+                <td><a href="/?q={{ c.customer_phone }}&today={{ today }}"><strong>{{ c.customer_phone }}</strong></a></td>
+                <td><span class="badge b-flag">{{ c.open_count }}</span></td>
+                <td class="meta">{{ c.ticket_ids }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2 style="margin-top:0; font-size:1.1rem;">Open Tickets &amp; Suggested Replies ({{ open_tickets|length }})</h2>
+      {% for t in open_tickets %}
+      <div class="ticket-card {% if t.open_count > 1 %}multi{% endif %}">
+        <div class="ticket-head">
+          <div>
+            <strong>{{ t.ticket_id }}</strong> ·
+            <a href="/?q={{ t.customer_phone }}&today={{ today }}">{{ t.customer_phone }}</a>
+            {% if t.latest_order %} ({{ t.latest_order.customer_name }}){% endif %}
+            · <span class="meta">{{ t.channel }} · {{ t.created_at }}</span>
+          </div>
+          <div>
+            {% if t.open_count > 1 %}<span class="badge b-flag">{{ t.open_count }} open tickets</span>{% endif %}
+            {% if t.is_delayed %}<span class="badge b-flag">Latest order &gt;7d</span>{% endif %}
+          </div>
+        </div>
+        <div><em>"{{ t.message }}"</em></div>
+        <div class="meta" style="margin-top:4px;">
+          {% if t.latest_order %}
+            Latest order: <strong>{{ t.latest_order.order_id }}</strong>
+            <span class="badge b-{{ t.latest_order.status }}">{{ t.latest_order.status }}</span>
+            ({{ t.latest_order['items'] }}, {{ t.latest_order.created_at[:10] }})
+          {% else %}
+            No order found for this phone number.
+          {% endif %}
+        </div>
+
+        <form method="post" action="/reply">
+          <input type="hidden" name="ticket_id" value="{{ t.ticket_id }}" />
+          <input type="hidden" name="q" value="{{ q }}" />
+          <input type="hidden" name="today" value="{{ today }}" />
+          <textarea name="reply_text">{{ t.sent_info.reply_text if t.sent_info else t.suggested_reply }}</textarea>
+          <button type="submit">Send reply</button>
+          {% if t.sent_info %}
+            <span class="meta" style="margin-left:8px;">Logged at {{ t.sent_info.sent_at }}</span>
+          {% endif %}
+        </form>
+      </div>
+      {% endfor %}
+    </section>
+  </div>
+</body>
+</html>

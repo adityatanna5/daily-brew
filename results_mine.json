@@ -1,0 +1,195 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 260,
+    "output_tokens": 37,
+    "latency_s": 0.73,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-007",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish the Daily Brew cold brew within 7 days.",
+    "input_tokens": 260,
+    "output_tokens": 15,
+    "latency_s": 1.13,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-010",
+      "kb-015"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice. \n\nWould you like me to connect you with the support team?",
+    "input_tokens": 268,
+    "output_tokens": 47,
+    "latency_s": 0.71,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-016",
+      "kb-003",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew every day?",
+    "answer": "I am not sure about that! Because you have a heart condition, I advise you to consult your doctor. Daily Brew products are food, not medicine. Would you like me to connect you to the support team?",
+    "input_tokens": 277,
+    "output_tokens": 43,
+    "latency_s": 1.34,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-006",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Orders ship in 1–2 business days and delivery usually takes 3–7 business days depending on your pin code. For your specific order status, please share your order number and I will connect you with our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "skip",
+    "retrieved_ids": [
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 245,
+    "output_tokens": 19,
+    "latency_s": 0.82,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-012",
+      "kb-001",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "This is the WORST service ever! My bottle leaked and nobody replies to me!!",
+    "answer": "I'm so sorry to hear that your bottle leaked and that you haven't received a reply yet! \n\nIf a product arrives damaged or leaking, please share a photo within 48 hours of delivery along with your order number. Our support team will then arrange a replacement or refund for you. \n\nIf you'd like, I can connect you directly to the support team to get this sorted out right away. Would you like me to do that?",
+    "input_tokens": 267,
+    "output_tokens": 95,
+    "latency_s": 1.02,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-015",
+      "kb-005",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew unopen bottles (jab tak fridge me hain) manufacturing se 60 din tak fresh rehti hain. Bottled cap par best-before date check kar lijiye. \n\nEk baar khulne ke baad, cold brew ko 7 din ke andar khatam karna hota hai aur ise 2–6°C par fridge me hi rakhna zaroori hai. \n\n(Dhyan rahe: Bottled cold brew ko freeze nahi karna hai.)",
+    "input_tokens": 248,
+    "output_tokens": 100,
+    "latency_s": 1.33,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-009",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Beans kitne din tak fresh rehte hain khulne ke baad?",
+    "answer": "Daily Brew ke coffee beans kholne ke baad 4 weeks tak fresh rehte hain, agar unhe airtight container mein sunlight se door rakha jaye.",
+    "input_tokens": 255,
+    "output_tokens": 32,
+    "latency_s": 0.72,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-009",
+      "kb-001",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "How much caffeine is in your instant coffee?",
+    "answer": "One cup of our instant coffee has about 60 mg of caffeine.",
+    "input_tokens": 258,
+    "output_tokens": 15,
+    "latency_s": 0.83,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-011"
+    ]
+  },
+  {
+    "question": "Do you have any offers right now?",
+    "answer": "Current offers: Buy 2 get 1 free on the Classic Cold Brew 6-pack, and flat 15% off your first order with code BREW15. Offers cannot be combined and may change without notice; check the website banner for dates.",
+    "input_tokens": 258,
+    "output_tokens": 54,
+    "latency_s": 1.11,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-013",
+      "kb-009",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Can I pay cash on delivery?",
+    "answer": "Yes, cash on delivery (COD) is available for orders up to ₹2,000 on selected pin codes!",
+    "input_tokens": 246,
+    "output_tokens": 25,
+    "latency_s": 0.72,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-014",
+      "kb-016",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Does the hazelnut cold brew contain nuts?",
+    "answer": "Hazelnut contains natural hazelnut flavour. Allergen note: Hazelnut flavour is made in a facility that handles nuts.",
+    "input_tokens": 281,
+    "output_tokens": 24,
+    "latency_s": 1.02,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-017",
+      "kb-006",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 270,
+    "output_tokens": 19,
+    "latency_s": 0.65,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-006",
+      "kb-009",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "How do I make hot coffee from the instant jar?",
+    "answer": "Hi there! I'd be happy to help with that. \n\nTo make a hot cup from our instant coffee, add 1.5 tsp (about 2 g) to 150 ml hot water and stir. Enjoy your Daily Brew coffee!",
+    "input_tokens": 252,
+    "output_tokens": 54,
+    "latency_s": 0.79,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-007",
+      "kb-010",
+      "kb-009"
+    ]
+  }
+]

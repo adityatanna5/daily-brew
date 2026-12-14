@@ -1,0 +1,16 @@
+{
+  "country_code": "AE",
+  "country_name": "UAE (Dubai)",
+  "currency": "AED",
+  "currency_symbol": "AED ",
+  "languages": ["en", "ar"],
+  "delivery_days": "1-3 business days (Dubai), 2-4 business days (other Emirates)",
+  "cod_limit": 300,
+  "free_shipping_above": 120,
+  "shipping_fee": 15,
+  "offers": [
+    "Flat 15% off first order with code BREW15AE"
+  ],
+  "support_hours": "Sun-Fri 9 AM - 7 PM GST",
+  "kb_overlay_dir": "kb/countries/ae"
+}

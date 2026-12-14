@@ -1,0 +1,17 @@
+{
+  "country_code": "IN",
+  "country_name": "India",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "languages": ["en", "hi-Latn"],
+  "delivery_days": "3-7 business days",
+  "cod_limit": 2000,
+  "free_shipping_above": 499,
+  "shipping_fee": 49,
+  "offers": [
+    "Buy 2 get 1 free on Classic Cold Brew 6-pack",
+    "Flat 15% off first order with code BREW15"
+  ],
+  "support_hours": "Mon-Sat 9 AM - 7 PM IST",
+  "kb_overlay_dir": "kb/countries/in"
+}

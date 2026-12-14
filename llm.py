@@ -1,6 +1,6 @@
 """Provider-agnostic call_llm. Returns (answer_text, input_tokens, output_tokens).
 Uses REAL token usage from the provider response. Only needs `requests`."""
-import os, requests
+import os, time, requests
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -13,14 +13,27 @@ def call_llm(system, user, model=None):
     model = model or MODEL_BIG
     if PROVIDER == "gemini":
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        r = requests.post(url, params={"key": KEY}, timeout=60, json={
+        gen_cfg = {"temperature": 0.2, "maxOutputTokens": 1500}
+        # Disable thinking on models that support thinkingBudget so answers aren't truncated
+        if "lite" not in model.lower():
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
+        payload = {
             "systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
-            "generationConfig": {"temperature": 0.2, "maxOutputTokens": 400}})
+            "generationConfig": gen_cfg,
+        }
+        for attempt in range(4):
+            r = requests.post(url, params={"key": KEY}, timeout=60, json=payload)
+            if r.status_code == 429 and attempt < 3:
+                time.sleep(10 * (attempt + 1))
+                continue
+            break
         r.raise_for_status(); d = r.json()
-        text = d["candidates"][0]["content"]["parts"][0]["text"]
+        parts = d["candidates"][0]["content"].get("parts", [])
+        text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
         u = d.get("usageMetadata", {})
-        return text.strip(), u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0)
+        out_tok = u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)
+        return text.strip(), u.get("promptTokenCount", 0), out_tok
     if PROVIDER in ("groq", "openai"):
         base = {"groq": "https://api.groq.com/openai/v1", "openai": "https://api.openai.com/v1"}[PROVIDER]
         r = requests.post(f"{base}/chat/completions", timeout=60,

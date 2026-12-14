@@ -1,0 +1,41 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500022,2026-11-24T23:45:00,whatsapp,where is my order??,open
+T504,9876500022,2026-11-26T04:42:00,whatsapp,My tracking hasn't moved in days.,open
+T505,9876500033,2026-11-27T01:58:00,whatsapp,"Bottle leaked on arrival, need replacement.",open
+T506,9339670711,2026-11-26T09:43:00,email,where is my order??,open
+T507,7219540831,2026-11-25T01:08:00,email,where is my order??,open
+T508,9876500022,2026-11-26T06:45:00,whatsapp,where is my order??,open
+T509,9339670711,2026-11-26T23:17:00,whatsapp,Can you share the AWB tracking link?,open
+T510,7219540831,2026-11-26T09:32:00,whatsapp,"Still waiting for delivery, any update?",open
+T511,9876500033,2026-11-28T08:57:00,whatsapp,"Order shows shipped long ago, please check.",open
+T512,9876500022,2026-11-28T09:23:00,whatsapp,"Order shows shipped long ago, please check.",open
+T513,7620057604,2026-11-25T07:50:00,whatsapp,"Order shows shipped long ago, please check.",open
+T514,9754586204,2026-11-27T07:42:00,email,"Order shows shipped long ago, please check.",open
+T515,9935822550,2026-11-25T10:37:00,email,Can you share the AWB tracking link?,closed
+T516,9592080329,2026-11-25T03:21:00,email,My tracking hasn't moved in days.,open
+T517,9810741110,2026-11-25T11:12:00,email,Can you share the AWB tracking link?,closed
+T518,9442185272,2026-11-26T02:26:00,whatsapp,My tracking hasn't moved in days.,open
+T519,8952266893,2026-11-26T04:42:00,email,"Bottle leaked on arrival, need replacement.",open
+T520,8668132202,2026-11-25T08:51:00,whatsapp,where is my order??,open
+T521,7895285932,2026-11-26T04:35:00,email,Can you share the AWB tracking link?,closed
+T522,7594025283,2026-11-25T07:19:00,whatsapp,Can you share the AWB tracking link?,open
+T523,9349957310,2026-11-28T05:01:00,whatsapp,"Order shows shipped long ago, please check.",closed
+T524,7915911873,2026-11-25T23:02:00,email,"Bottle leaked on arrival, need replacement.",open
+T525,7127681228,2026-11-28T01:36:00,email,"Order shows shipped long ago, please check.",open
+T526,7432091877,2026-11-26T01:15:00,whatsapp,My tracking hasn't moved in days.,open
+T527,8200273738,2026-11-27T07:45:00,whatsapp,where is my order??,open
+T528,7607526654,2026-11-25T05:15:00,whatsapp,"Order shows shipped long ago, please check.",closed
+T529,9760146764,2026-11-25T07:16:00,email,Can you share the AWB tracking link?,open
+T530,7877621770,2026-11-24T23:04:00,whatsapp,"Still waiting for delivery, any update?",open
+T531,7127681228,2026-11-26T09:43:00,whatsapp,Can you share the AWB tracking link?,open
+T532,9393421844,2026-11-27T05:00:00,whatsapp,"Still waiting for delivery, any update?",open
+T533,8182389284,2026-11-24T05:19:00,email,Can you share the AWB tracking link?,open
+T534,9474745382,2026-11-27T00:52:00,whatsapp,"Bottle leaked on arrival, need replacement.",open
+T535,8402533494,2026-11-28T04:24:00,whatsapp,My tracking hasn't moved in days.,open
+T536,8491541578,2026-11-26T23:12:00,whatsapp,"I never got my coffee, refund please",open
+T537,7117647321,2026-11-24T10:05:00,whatsapp,"Still waiting for delivery, any update?",open
+T538,9261953189,2026-11-28T07:56:00,email,where is my order??,open
+T539,9602866993,2026-11-25T01:12:00,whatsapp,where is my order??,open
+T540,8902099969,2026-11-28T01:23:00,whatsapp,"Still waiting for delivery, any update?",open

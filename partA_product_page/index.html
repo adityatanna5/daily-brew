@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Brew – Product Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="offer-banner" class="offer-banner" role="region" aria-label="Active store offer" hidden>
+    <span id="offer-text"></span>
+    <span id="offer-code-wrap" class="offer-code-wrap" hidden>
+      Use code <strong id="offer-code" class="offer-code"></strong>
+    </span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="?product=classic-cold-brew" class="brand">Daily Brew</a>
+      <nav aria-label="Product switcher" class="switcher">
+        <a id="link-classic" href="?product=classic-cold-brew">Classic</a>
+        <a id="link-hazelnut" href="?product=hazelnut-cold-brew">Hazelnut</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main" class="container">
+    <p id="error-box" class="error-box" role="alert" hidden></p>
+
+    <section class="hero" aria-labelledby="product-title">
+      <figure class="media-card">
+        <img id="product-image" src="" alt="" width="400" height="320" />
+      </figure>
+
+      <div class="buy-info">
+        <span id="product-badge" class="badge" hidden></span>
+        <h1 id="product-title" class="product-title">Loading product…</h1>
+        <p id="product-subtitle" class="product-subtitle"></p>
+
+        <div class="rating-summary" id="rating-summary"></div>
+
+        <div class="price-row" aria-label="Pricing">
+          <span id="product-price" class="price"></span>
+          <s id="product-mrp" class="mrp"></s>
+          <span id="product-discount" class="discount"></span>
+        </div>
+
+        <div class="buy-controls">
+          <label for="qty-select" class="sr-only">Quantity</label>
+          <select id="qty-select" class="qty-select">
+            <option value="1">Qty: 1</option>
+            <option value="2">Qty: 2</option>
+            <option value="3">Qty: 3</option>
+          </select>
+          <button id="add-to-cart" type="button" class="btn-primary">Add to cart</button>
+        </div>
+        <p id="cart-feedback" class="cart-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="heading-benefits">
+      <h2 id="heading-benefits">Why you'll love it</h2>
+      <ul id="benefits-list" class="benefits-list"></ul>
+    </section>
+
+    <section class="grid-two">
+      <article class="card" aria-labelledby="heading-ingredients">
+        <h2 id="heading-ingredients">Ingredients</h2>
+        <p id="product-ingredients" class="body-copy"></p>
+      </article>
+
+      <article class="card" aria-labelledby="heading-serve">
+        <h2 id="heading-serve">How to serve</h2>
+        <ol id="serve-list" class="serve-list"></ol>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="heading-faqs">
+      <h2 id="heading-faqs">Frequently asked questions</h2>
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="heading-reviews">
+      <div class="reviews-header">
+        <h2 id="heading-reviews">Customer reviews</h2>
+        <span id="reviews-badge" class="reviews-badge"></span>
+      </div>
+      <div id="reviews-list" class="reviews-list"></div>
+    </section>
+  </main>
+
+  <aside class="sticky-bar" aria-label="Quick purchase bar">
+    <div class="sticky-price-wrap">
+      <strong id="sticky-price" class="sticky-price"></strong>
+      <span id="sticky-discount" class="sticky-discount"></span>
+    </div>
+    <button id="sticky-add" type="button" class="btn-primary">Add to cart</button>
+  </aside>
+
+  <footer class="site-footer container">
+    <p>Daily Brew · Product data loaded from JSON · Offer dates tested via <code>?now=YYYY-MM-DD</code></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

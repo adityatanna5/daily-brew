@@ -1,0 +1,381 @@
+:root {
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --ink: #1e1915;
+  --muted: #655d55;
+  --border: #e7dfd4;
+  --accent: #3d2817;
+  --accent-hover: #291a0e;
+  --offer-bg: #2a1c10;
+  --offer-ink: #fdf6ec;
+  --badge-bg: #efe3d2;
+  --green-bg: #dcfce7;
+  --green-ink: #166534;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding-bottom: 76px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.offer-banner {
+  background: var(--offer-bg);
+  color: var(--offer-ink);
+  text-align: center;
+  padding: 10px 14px;
+  font-size: 0.875rem;
+}
+
+.offer-banner[hidden] { display: none; }
+
+.offer-code-wrap { margin-left: 6px; }
+
+.offer-code {
+  background: rgba(255, 255, 255, 0.16);
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 54px;
+  gap: 12px;
+}
+
+.brand {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.switcher {
+  display: flex;
+  gap: 8px;
+}
+
+.switcher a {
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.switcher a.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.error-box {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin: 18px 0;
+}
+
+.media-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.media-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.product-title {
+  margin: 0 0 6px;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+.product-subtitle {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.rating-summary {
+  font-size: 0.9rem;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.price {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.mrp {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.discount {
+  background: var(--green-bg);
+  color: var(--green-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.buy-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.qty-select {
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  flex: 1;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover { background: var(--accent-hover); }
+
+.cart-feedback {
+  min-height: 1.2em;
+  margin: 8px 0 0;
+  font-size: 0.88rem;
+  color: var(--green-ink);
+  font-weight: 500;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 1.12rem;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.benefits-list li {
+  background: #fcfaf6;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.benefit-title {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.benefit-detail {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.body-copy { margin: 0; color: var(--ink); font-size: 0.95rem; }
+
+.serve-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.95rem;
+}
+
+.serve-list li + li { margin-top: 6px; }
+
+.faq-list details {
+  border-top: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.faq-list details:first-child { border-top: none; padding-top: 0; }
+.faq-list details:last-child { padding-bottom: 0; }
+
+.faq-list summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.faq-list p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.reviews-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.reviews-header h2 { margin: 0; }
+
+.reviews-badge {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.reviews-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.review-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  background: #fcfaf6;
+}
+
+.review-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.review-author { font-weight: 700; color: var(--ink); }
+.review-text { margin: 0; font-size: 0.92rem; }
+
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.sticky-price-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.sticky-price { font-size: 1.1rem; }
+.sticky-discount { font-size: 0.78rem; color: var(--green-ink); font-weight: 600; }
+
+.sticky-bar .btn-primary {
+  flex: 0 0 auto;
+  padding: 10px 18px;
+}
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  padding: 8px 16px 20px;
+}
+
+@media (min-width: 768px) {
+  body { padding-bottom: 24px; }
+  .hero { grid-template-columns: 1fr 1fr; align-items: start; gap: 28px; }
+  .benefits-list { grid-template-columns: repeat(3, 1fr); }
+  .grid-two { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .reviews-list { grid-template-columns: repeat(3, 1fr); }
+  .sticky-bar { display: none; }
+}

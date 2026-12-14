@@ -1,0 +1,74 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "title": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 pack",
+  "subtitle": "100% Arabica with natural roasted hazelnut aroma",
+  "badge": "Fan Favourite",
+  "price": 580,
+  "mrp": 660,
+  "currency": "₹",
+  "image": "assets/hazelnut-cold-brew.svg",
+  "image_alt": "Six 200 ml bottles of Daily Brew Hazelnut Cold Brew in an amber carrier pack",
+  "benefits": [
+    {
+      "title": "Natural hazelnut flavour",
+      "detail": "Subtle roasted-nut aroma layered onto our 16-hour cold-steeped Arabica base."
+    },
+    {
+      "title": "Cafe-style iced latte at home",
+      "detail": "Pairs effortlessly with dairy or almond milk over ice with no syrup needed."
+    },
+    {
+      "title": "150 mg caffeine per bottle",
+      "detail": "Ready-to-drink convenience for workdays, travel, and post-lunch slumps."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee, natural hazelnut flavour. Allergen note: Hazelnut flavour is made in a facility that handles nuts.",
+  "how_to_serve": [
+    "Chill at 2–6°C before opening (do not freeze).",
+    "Pour over ice and top with 100 ml cold milk for an instant hazelnut iced latte.",
+    "Prefer it black? Drink straight from the chilled bottle.",
+    "Once opened, keep refrigerated and finish within 7 days."
+  ],
+  "faqs": [
+    {
+      "q": "Does Hazelnut Cold Brew contain real nuts?",
+      "a": "It uses natural hazelnut flavour and is made in a facility that handles nuts. Please check the allergen note before ordering if you have a nut allergy."
+    },
+    {
+      "q": "Is Hazelnut Cold Brew sweetened?",
+      "a": "It has no heavy syrup—just natural hazelnut aroma blended into our smooth cold brew."
+    },
+    {
+      "q": "How should I store the 6-pack?",
+      "a": "Keep refrigerated at 2–6°C. Unopened bottles last 60 days from manufacture; finish opened bottles within 7 days."
+    },
+    {
+      "q": "Is Cash on Delivery available?",
+      "a": "Yes, COD is available on orders up to ₹2,000 on selected pin codes, and prepaid orders above ₹499 get free shipping."
+    }
+  ],
+  "reviews": {
+    "average": 4.7,
+    "count": 89,
+    "items": [
+      {
+        "author": "Vikram D.",
+        "rating": 5,
+        "date": "2026-11-21",
+        "text": "Smells like roasted hazelnuts without tasting artificial or overly sweet."
+      },
+      {
+        "author": "Kavya N.",
+        "rating": 5,
+        "date": "2026-11-15",
+        "text": "Half cold brew, half cold milk over ice—my favourite morning ritual."
+      },
+      {
+        "author": "Aditya M.",
+        "rating": 4,
+        "date": "2026-11-02",
+        "text": "Great aroma and smooth finish. Glad the nut-facility warning is clearly printed."
+      }
+    ]
+  }
+}

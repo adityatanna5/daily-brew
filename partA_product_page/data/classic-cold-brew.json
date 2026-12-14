@@ -1,0 +1,74 @@
+{
+  "slug": "classic-cold-brew",
+  "title": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "subtitle": "Slow-steeped 100% Arabica · Smooth & zero added sugar",
+  "badge": "Bestseller",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "image": "assets/classic-cold-brew.svg",
+  "image_alt": "Six 200 ml glass bottles of Daily Brew Classic Cold Brew packed in a brown carrier box",
+  "benefits": [
+    {
+      "title": "16-hour slow cold steep",
+      "detail": "Brewed cold for lower acidity and a naturally chocolatey finish without bitterness."
+    },
+    {
+      "title": "150 mg clean caffeine per bottle",
+      "detail": "Consistent everyday energy from single-origin Indian Arabica beans."
+    },
+    {
+      "title": "Zero added sugar",
+      "detail": "Only filtered water and coffee—enjoy black or customize with milk and ice."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee. No added sugar or preservatives.",
+  "how_to_serve": [
+    "Keep bottles refrigerated at 2–6°C (do not freeze).",
+    "Shake gently and pour chilled over a glass of ice.",
+    "Drink straight for bold flavour or dilute 1:1 with water or milk.",
+    "Once opened, finish the bottle within 7 days."
+  ],
+  "faqs": [
+    {
+      "q": "How long does the cold brew stay fresh?",
+      "a": "Unopened bottles stay fresh for 60 days from manufacture when refrigerated. Once opened, finish within 7 days."
+    },
+    {
+      "q": "How much caffeine is in one 200 ml bottle?",
+      "a": "Each 200 ml bottle contains about 150 mg of caffeine."
+    },
+    {
+      "q": "Does Classic Cold Brew contain any sugar or dairy?",
+      "a": "No. Classic Cold Brew has only filtered water and 100% Arabica coffee—no added sugar and dairy-free."
+    },
+    {
+      "q": "How fast do orders ship and deliver?",
+      "a": "Orders ship within 1–2 business days and arrive in 3–7 business days depending on your pin code. Prepaid orders above ₹499 ship free."
+    }
+  ],
+  "reviews": {
+    "average": 4.8,
+    "count": 142,
+    "items": [
+      {
+        "author": "Asha R.",
+        "rating": 5,
+        "date": "2026-11-19",
+        "text": "Super smooth with zero sour aftertaste. My 4 PM iced coffee takes 10 seconds now."
+      },
+      {
+        "author": "Rohit K.",
+        "rating": 5,
+        "date": "2026-11-12",
+        "text": "Strong enough to dilute 1:1 with oat milk and still tastes like a proper cafe brew."
+      },
+      {
+        "author": "Meera S.",
+        "rating": 4,
+        "date": "2026-11-04",
+        "text": "Love that there is no added sugar. Glass bottles arrived chilled and well packed."
+      }
+    ]
+  }
+}
